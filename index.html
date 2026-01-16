@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <link rel="stylesheet" href="style.css">
+  
+  <title>Frontend Mentor | Browser extensions manager UI</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    .attribution{
+       font-size: 15px;
+       font-weight: bold;
+        text-align: center;
+        color:black;
+        margin-top: 10px;
+       }
+    .attribution a { 
+      color: white;
+      text-decoration: none;
+      
+      
+     }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="logo">
+        <img src="logo.svg" alt="">
+      </div>
+      <button class="theme-toggle" aria-pressed="false" aria-label="Toggle theme">
+        <img src="icon-sun.svg" alt="">
+      </button>
+    </div>
+    <div class="hero">
+      <h1>Extension List</h1>
+      <div class="hero-links">
+        <a href="#" class="pill active" aria-pressed="true">All</a>
+        <a href="#" class="pill" aria-pressed="false">Active</a>
+        <a href="#" class="pill" aria-pressed="false">Inactive</a>
+      </div>
+    </div>
+        <div class="row-one">
+
+          <div class="box-one">
+          <div class="inner-box-one">
+            <img src="logo-devlens.svg" alt="">
+            <div>
+              <b>DevLens</b>
+              <p>Quickly inspect page layouts and visualize element boundaries.</p>
+            </div>
+          </div>
+          <div class="inner-box-two">
+               <a href="#">Remove</a>
+               <label class="switch" aria-label="Toggle extension">
+                 <input type="checkbox" class="switch-input" checked>
+                 <span class="switch-track"><span class="switch-thumb"></span></span>
+               </label>
+          </div>
+          </div>
+
+            <div class="box-one">
+          <div class="inner-box-one">
+            <img src="logo-style-spy.svg" alt="">
+            <div>
+              <b>StyleSpy</b>
+              <p>Instantly analyze and copy CSS from any webpage element.</p>
+            </div>
+          </div>
+          <div class="inner-box-two">
+               <a href="#">Remove</a>
+               <label class="switch" aria-label="Toggle extension">
+                 <input type="checkbox" class="switch-input" checked>
+                 <span class="switch-track"><span class="switch-thumb"></span></span>
+               </label>
+          </div>
+            </div>
+
+           <div class="box-one">
+          <div class="inner-box-one">
+            <img src="logo-speed-boost.svg" alt="">
+            <div>
+              <b>SpeedBoost</b>
+              <p>Optimizes browser resources usage to accelerate page loading.</p>
+            </div>
+          </div>
+          <div class="inner-box-two">
+               <a href="#">Remove</a>
+               <label class="switch" aria-label="Toggle extension">
+                 <input type="checkbox" class="switch-input">
+                 <span class="switch-track"><span class="switch-thumb"></span></span>
+               </label>
+          </div>
+           </div>
+
+        </div>
+        <br>
+         <div class="row-one">
+          
+          <div class="box-one">
+          <div class="inner-box-one">
+            <img src="logo-json-wizard.svg" alt="">
+            <div>
+              <b>JSONWizard</b>
+              <p>Formats, validates, and prettifies JSON responses in-browser.</p>
+            </div>
+          </div>
+          <div class="inner-box-two">
+               <a href="#">Remove</a>
+               <label class="switch" aria-label="Toggle extension">
+                 <input type="checkbox" class="switch-input" checked>
+                 <span class="switch-track"><span class="switch-thumb"></span></span>
+               </label>
+          </div>
+          </div>
+
+            <div class="box-one">
+          <div class="inner-box-one">
+            <img src="logo-tab-master-pro.svg" alt="">
+            <div>
+              <b>TabMaster Pro</b>
+              <p>Organizes browser tabs into groups and sessions.</p>
+            </div>
+          </div>
+          <div class="inner-box-two">
+               <a href="#">Remove</a>
+               <label class="switch" aria-label="Toggle extension">
+                 <input type="checkbox" class="switch-input" checked>
+                 <span class="switch-track"><span class="switch-thumb"></span></span>
+               </label>
+          </div>
+            </div>
+
+           <div class="box-one">
+          <div class="inner-box-one">
+            <img src="logo-viewport-buddy.svg" alt="">
+            <div>
+              <b>ViewportBuddy</b>
+              <p>Simulates various screen resolutions directly within the browser.</p>
+            </div>
+          </div>
+          <div class="inner-box-two">
+               <a href="#">Remove</a>
+               <label class="switch" aria-label="Toggle extension">
+                 <input type="checkbox" class="switch-input">
+                 <span class="switch-track"><span class="switch-thumb"></span></span>
+               </label>
+          </div>
+           </div>
+
+           
+        </div>
+        <br>
+       <div class="row-one">
+            <div class="box-one">
+          <div class="inner-box-one">
+            <img src="logo-markup-notes.svg" alt="">
+            <div>
+              <b> Markup Notes</b>
+              <p>  Enables annotation and notes directly onto webpages for collaborative debugging.</p>
+            </div>
+          </div>
+          <div class="inner-box-two">
+               <a href="#">Remove</a>
+               <label class="switch" aria-label="Toggle extension">
+                 <input type="checkbox" class="switch-input" checked>
+                 <span class="switch-track"><span class="switch-thumb"></span></span>
+               </label>
+          </div>
+          </div>
+
+            <div class="box-one">
+          <div class="inner-box-one">
+            <img src="logo-grid-guides.svg" alt="">
+            <div>
+              <b>GridGuides</b>
+              <p>Overlay customizable grids and alignment guides on any webpage.</p>
+            </div>
+          </div>
+          <div class="inner-box-two">
+               <a href="#">Remove</a>
+               <label class="switch" aria-label="Toggle extension">
+                 <input type="checkbox" class="switch-input">
+                 <span class="switch-track"><span class="switch-thumb"></span></span>
+               </label>
+          </div>
+            </div>
+
+           <div class="box-one">
+          <div class="inner-box-one">
+            <img src="logo-palette-picker.svg" alt="">
+            <div>
+              <b>Palette Picker</b>
+              <p>Instantly extracts color palettes from any webpage.</p>
+            </div>
+          </div>
+          <div class="inner-box-two">
+               <a href="#">Remove</a>
+               <label class="switch" aria-label="Toggle extension">
+                 <input type="checkbox" class="switch-input" checked>
+                 <span class="switch-track"><span class="switch-thumb"></span></span>
+               </label>
+          </div>
+           </div>
+
+        </div>
+        <br>
+         <div class="row-one">
+           <div class="box-one">
+          <div class="inner-box-one">
+            <img src="logo-link-checker.svg" alt="">
+            <div>
+              <b>LinkChecker</b>
+              <p>Scans and highlights broken links on any page.</p>
+            </div>
+          </div>
+          <div class="inner-box-two">
+               <a href="#">Remove</a>
+               <label class="switch" aria-label="Toggle extension">
+                 <input type="checkbox" class="switch-input" checked>
+                 <span class="switch-track"><span class="switch-thumb"></span></span>
+               </label>
+          </div>
+           </div>
+   
+            <div class="box-one">
+          <div class="inner-box-one">
+            <img src="logo-dom-snapshot.svg" alt="">
+            <div>
+              <b>DOM Snapshot</b>
+              <p>Capture and export DOM structures quickly.</p>
+            </div>
+          </div>
+          <div class="inner-box-two">
+               <a href="#">Remove</a>
+               <label class="switch" aria-label="Toggle extension">
+                 <input type="checkbox" class="switch-input">
+                 <span class="switch-track"><span class="switch-thumb"></span></span>
+               </label>
+          </div>
+           </div>
+ 
+            
+            <div class="box-one">
+          <div class="inner-box-one">
+            <img src="images/logo-console-plus.svg" alt="">
+            <div>
+              <b>ConsolePlus</b>
+              <p>enhanced developer console with advanced filtering and logging.</p>
+            </div>
+          </div>
+          <div class="inner-box-two">
+               <a href="#">Remove</a>
+               <label class="switch" aria-label="Toggle extension">
+                 <input type="checkbox" class="switch-input" checked>
+                 <span class="switch-track"><span class="switch-thumb"></span></span>
+               </label>
+          </div>
+           </div>
+        </div>
+  </header>
+
+  <div class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. 
+    Coded by <a href="#">Dev Emma</a>.
+  </div>
+  <script>console.log('inline loader: reached bottom of body'); document.body && document.body.setAttribute('data-inline-loader','1');</script>
+  <script src="script.js"></script>
+</body>
+</html>
